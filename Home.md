@@ -16,12 +16,13 @@ Then you can use the newly created litespeedcache.zip for uploading.
 
 ## Shop owner needs to adjust .htaccess
 
+Auto update is supported since v1.1.2. If it fails, you can update manually.
 At the top of your .htaccess file, located in the document root of your PrestaShop installation, add the following:
 
-    ## LITESPEED CACHE PLUGIN ADDED ##
-    <IfModule LiteSpeed>
-    CacheLookup on
-    </IfModule>
-    ## LITESPEED CACHE PLUGIN ADDED END ##
+	# LITESPEED_CACHE_START Do not remove this comment line, LiteSpeedCache plugin will automatically update this block
+	<IfModule LiteSpeed>
+	CacheLookup on
+	</IfModule>
+	# LITESPEED_CACHE_END
 
 This part needs to manually adjust at the moment, may be automated in future.
