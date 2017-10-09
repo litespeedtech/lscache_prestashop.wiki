@@ -9,3 +9,19 @@ If you download the zip file directly from github, please do the following to re
 * `zip -r litespeedcache.zip litespeedcache`
 
 Then you can use the newly created litespeedcache.zip for uploading.
+
+## Server Admin needs to set up cache root
+
+[LiteSpeed Cache Root Set up](https://www.litespeedtech.com/support/wiki/doku.php/litespeed_wiki:cache:common_installation#web_server_configuration) for different platform. 
+
+## Shop owner needs to adjust .htaccess
+
+At the top of your .htaccess file, located in the document root of your PrestaShop installation, add the following:
+
+    ## LITESPEED CACHE PLUGIN ADDED ##
+    <IfModule LiteSpeed>
+    CacheLookup on
+    </IfModule>
+    ## LITESPEED CACHE PLUGIN ADDED END ##
+
+This part needs to manually do it at the moment, may be automated in future.
