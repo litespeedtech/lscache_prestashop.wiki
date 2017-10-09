@@ -24,4 +24,4 @@ At the top of your .htaccess file, located in the document root of your PrestaSh
     </IfModule>
     ## LITESPEED CACHE PLUGIN ADDED END ##
 
-This part needs to manually do it at the moment, may be automated in future.
+This part needs to manually adjust at the moment, may be automated in future.
